@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">"SmartKarshak Xs"</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="action_settings">Settings</string>
+    <string name="settings_name">Smart Karshak Xs - Settings</string>
+    <string name="UpdateUrl">"192.168.1.1"</string>
+    <string name="usrSettings">"User Settings"</string>
+    <string name="sysSettings">"System Settings"</string>
+    <string name="aboutapp">"About"</string>
+    <string name="LogoBig">"Smart Karshak Main Logo"</string>
+    <string name="Image_PhA">"Phase A Power"</string>
+    <string name="Image_PhB">"Phase B Power"</string>
+    <string name="Image_PhC">"Phase C Power"</string>
+    <string name="syssettings_img">"Coming Soon.."</string>
+
+</resources>

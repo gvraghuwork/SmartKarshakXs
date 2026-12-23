@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/home"
+            android:title="Home"
+            android:icon="@drawable/ic_home_black" />
+    </group>
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/motor0"
+            android:title="Motor 0" />
+        <item
+            android:id="@+id/motor1"
+            android:title="Motor 1" />
+        <item
+            android:id="@+id/motor2"
+            android:title="Motor 2" />
+        <item
+            android:id="@+id/motor3"
+            android:title="Motor 3" />
+        <item
+            android:id="@+id/motor4"
+            android:title="Motor 4" />
+        <item
+            android:id="@+id/motor5"
+            android:title="Motor 5" />
+        <item
+            android:id="@+id/motor6"
+            android:title="Motor 6" />
+        <item
+            android:id="@+id/motor7"
+            android:title="Motor 7" />
+        <item
+            android:id="@+id/motor8"
+            android:title="Motor 8" />
+        <item
+            android:id="@+id/motor9"
+            android:title="Motor 9" />
+
+    </group>
+
+</menu>

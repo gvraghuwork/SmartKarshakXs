@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+        <item android:title="@string/usrSettings"
+                android:id="@+id/usrSettings"/>
+        <item android:title="@string/sysSettings"
+            android:id="@+id/sysSettings"/>
+        <item android:title="@string/aboutapp"
+            android:id = "@+id/about"/>
+</menu>
